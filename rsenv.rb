@@ -1,8 +1,8 @@
 class Rsenv < Formula
   desc "Unified development environment manager: hierarchical env vars, file guarding, and swap-in/out"
   homepage "https://github.com/sysid/rs-env"
-  url "https://github.com/sysid/rs-env/archive/refs/tags/v8.0.1.tar.gz"
-  sha256 "c7843a29eedd7d8bc42478c952f211d16aa104bca004f16ac0d82246116c2df6"
+  url "https://github.com/sysid/rs-env/archive/refs/tags/v8.1.0.tar.gz"
+  sha256 "d1c3627a1974a0fa314dfde2f20eadac6f9c34395378c56b8b6779eed5a172b7"
   license "BSD-3-Clause"
 
   depends_on "rust" => :build
